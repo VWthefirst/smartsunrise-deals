@@ -115,7 +115,11 @@
           2,
           3
         ]
-      }
+      },
+      "low365": 9.9,
+      "low365Date": "2026-12-01",
+      "suggestedAlarmPrice": 10.4,
+      "daysOfData": 1
     },
     {
       "id": "wiz-colors-e27-a80",
@@ -170,7 +174,11 @@
           2,
           3
         ]
-      }
+      },
+      "low365": 29.99,
+      "low365Date": "2026-12-01",
+      "suggestedAlarmPrice": 31.5,
+      "daysOfData": 1
     },
     {
       "id": "wiz-colors-e14",
@@ -225,7 +233,11 @@
           2,
           3
         ]
-      }
+      },
+      "low365": 19.99,
+      "low365Date": "2026-12-01",
+      "suggestedAlarmPrice": 21.0,
+      "daysOfData": 1
     },
     {
       "id": "wiz-colors-gu10",
@@ -280,7 +292,11 @@
           2,
           3
         ]
-      }
+      },
+      "low365": 12.83,
+      "low365Date": "2026-12-01",
+      "suggestedAlarmPrice": 13.5,
+      "daysOfData": 1
     },
     {
       "id": "hue-essential-color-e27",
@@ -358,7 +374,11 @@
           2,
           3
         ]
-      }
+      },
+      "low365": 22.9,
+      "low365Date": "2026-12-01",
+      "suggestedAlarmPrice": 24.0,
+      "daysOfData": 1
     },
     {
       "id": "hue-color-ambiance-e27",
@@ -398,7 +418,11 @@
         "rowPackSizes": [
           1
         ]
-      }
+      },
+      "low365": 49.37,
+      "low365Date": "2026-12-01",
+      "suggestedAlarmPrice": 51.8,
+      "daysOfData": 1
     },
     {
       "id": "hue-color-ambiance-e14",
@@ -436,7 +460,11 @@
         "rowPackSizes": [
           1
         ]
-      }
+      },
+      "low365": 54.9,
+      "low365Date": "2026-12-01",
+      "suggestedAlarmPrice": 57.6,
+      "daysOfData": 1
     },
     {
       "id": "hue-essential-color-gu10",
@@ -498,7 +526,11 @@
           2,
           3
         ]
-      }
+      },
+      "low365": 19.19,
+      "low365Date": "2026-12-01",
+      "suggestedAlarmPrice": 20.1,
+      "daysOfData": 1
     },
     {
       "id": "hue-color-ambiance-gu10",
@@ -536,7 +568,11 @@
         "rowPackSizes": [
           1
         ]
-      }
+      },
+      "low365": 51.9,
+      "low365Date": "2026-12-01",
+      "suggestedAlarmPrice": 54.5,
+      "daysOfData": 1
     },
     {
       "id": "hue-color-ambiance-mr16",
@@ -600,7 +636,11 @@
           1,
           2
         ]
-      }
+      },
+      "low365": 54.6,
+      "low365Date": "2026-12-01",
+      "suggestedAlarmPrice": 57.3,
+      "daysOfData": 1
     }
   ],
   "moreOffers": [
@@ -699,7 +739,11 @@
           2,
           3
         ]
-      }
+      },
+      "low365": 9.9,
+      "low365Date": "2026-12-01",
+      "suggestedAlarmPrice": 10.4,
+      "daysOfData": 1
     },
     {
       "id": "govee-h6008-e27",
@@ -730,7 +774,11 @@
         "rowPackSizes": [
           2
         ]
-      }
+      },
+      "low365": 10.0,
+      "low365Date": "2026-12-01",
+      "suggestedAlarmPrice": 10.5,
+      "daysOfData": 1
     },
     {
       "id": "govee-h1401-e27",
@@ -785,7 +833,11 @@
           2,
           3
         ]
-      }
+      },
+      "low365": 29.99,
+      "low365Date": "2026-12-01",
+      "suggestedAlarmPrice": 31.5,
+      "daysOfData": 1
     }
   ],
   "affiliateDisclosure": "Beim Kauf erhält der Entwickler eine Provision. Der Preis bleibt für dich gleich.",
