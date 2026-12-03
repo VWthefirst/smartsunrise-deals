@@ -27,8 +27,8 @@
       "socket": "E27",
       "kind": "color",
       "imageUrl": "https://m.media-amazon.com/images/I/71QzoBdUK9L._AC_SL1500_.jpg",
-      "ratingApprox": 4.5,
-      "reviewCountApprox": 990,
+      "ratingApprox": 4.6,
+      "reviewCountApprox": 1000,
       "variants": [
         {
           "asin": "B0BFJLTTL7",
@@ -119,7 +119,14 @@
       "low365": 9.9,
       "low365Date": "2026-12-03",
       "suggestedAlarmPrice": 10.4,
-      "daysOfData": 3
+      "daysOfData": 3,
+      "features": [
+        "WLAN, ohne Bridge",
+        "16 Millionen Farben",
+        "806 Lumen, Fassung E27",
+        "Weiß 2000–6500 Kelvin",
+        "App, Sprache und WiZmote"
+      ]
     },
     {
       "id": "wiz-colors-e27-a80",
@@ -178,7 +185,16 @@
       "low365": 29.99,
       "low365Date": "2026-12-03",
       "suggestedAlarmPrice": 31.5,
-      "daysOfData": 3
+      "daysOfData": 3,
+      "ratingApprox": 3.7,
+      "reviewCountApprox": 23,
+      "features": [
+        "Sehr hell, 2452 Lumen",
+        "Dimmbar bis 1 %",
+        "Matter-fähig, ohne Bridge",
+        "Große Form A80, E27",
+        "SpaceSense mit zwei Lampen"
+      ]
     },
     {
       "id": "wiz-colors-e14",
@@ -237,7 +253,16 @@
       "low365": 19.99,
       "low365Date": "2026-12-03",
       "suggestedAlarmPrice": 21.0,
-      "daysOfData": 3
+      "daysOfData": 3,
+      "ratingApprox": 4.5,
+      "reviewCountApprox": 1162,
+      "features": [
+        "Kerzenform E14, 470 Lumen",
+        "WLAN, ohne Bridge",
+        "16 Millionen Farben",
+        "Weiß 2000–6500 Kelvin",
+        "SpaceSense ohne Extra-Sensor"
+      ]
     },
     {
       "id": "wiz-colors-gu10",
@@ -296,7 +321,14 @@
       "low365": 12.83,
       "low365Date": "2026-12-01",
       "suggestedAlarmPrice": 13.5,
-      "daysOfData": 3
+      "daysOfData": 3,
+      "features": [
+        "Glas-Spot, Fassung GU10",
+        "345 Lumen, ohne Bridge",
+        "Dimmbar bis 1 %",
+        "Weiß 2200–6500 Kelvin",
+        "Matter-fähig, WiZ-App"
+      ]
     },
     {
       "id": "hue-essential-color-e27",
@@ -306,7 +338,7 @@
       "kind": "color",
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/P/B0FJ8YC69S.01.LZZZZZZZ.jpg",
       "ratingApprox": 4.7,
-      "reviewCountApprox": 1098,
+      "reviewCountApprox": 1433,
       "bridgeRequired": true,
       "compatibilityNote": "Günstigere Hue-Variante (806 lm). Bridge nötig.",
       "warning": {
@@ -378,7 +410,14 @@
       "low365": 21.99,
       "low365Date": "2026-12-03",
       "suggestedAlarmPrice": 23.1,
-      "daysOfData": 3
+      "daysOfData": 3,
+      "features": [
+        "Günstigere Hue, 806 Lumen",
+        "Dimmen bis 2 %",
+        "Weiß 2200–6500 Kelvin",
+        "Hue-Szenen und Sprache",
+        "Bridge für volle Funktionen"
+      ]
     },
     {
       "id": "hue-color-ambiance-e27",
@@ -388,7 +427,7 @@
       "kind": "color",
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/P/B0FJ8TQFGP.01.LZZZZZZZ.jpg",
       "ratingApprox": 4.6,
-      "reviewCountApprox": 171,
+      "reviewCountApprox": 259,
       "bridgeRequired": true,
       "compatibilityNote": "Für SmartSunrise und volle Hue-Funktionen brauchst du eine Hue Bridge (separat oder im Starter-Set).",
       "warning": {
@@ -422,7 +461,14 @@
       "low365": 49.37,
       "low365Date": "2026-12-03",
       "suggestedAlarmPrice": 51.8,
-      "daysOfData": 3
+      "daysOfData": 3,
+      "features": [
+        "Heller als Essential, 1100 Lumen",
+        "Dimmen bis 0,2 %",
+        "Tageslicht bis 17.000 Kelvin",
+        "Chromasync für gleiche Farben",
+        "Lebensdauer 25.000 Stunden"
+      ]
     },
     {
       "id": "hue-color-ambiance-e14",
@@ -464,7 +510,16 @@
       "low365": 53.99,
       "low365Date": "2026-12-02",
       "suggestedAlarmPrice": 56.7,
-      "daysOfData": 3
+      "daysOfData": 3,
+      "ratingApprox": 4.7,
+      "reviewCountApprox": 15,
+      "features": [
+        "Kerzenform E14, 500 Lumen",
+        "Weiß 1000–20.000 Kelvin",
+        "Dimmen bis 0,2 %",
+        "Chromasync und Kerzeneffekt",
+        "Matter-fähig, Bridge nötig"
+      ]
     },
     {
       "id": "hue-essential-color-gu10",
@@ -530,7 +585,16 @@
       "low365": 19.19,
       "low365Date": "2026-12-03",
       "suggestedAlarmPrice": 20.1,
-      "daysOfData": 3
+      "daysOfData": 3,
+      "ratingApprox": 4.6,
+      "reviewCountApprox": 987,
+      "features": [
+        "Günstiger Hue-Spot, 345 Lumen",
+        "Fassung GU10",
+        "Dimmen bis 2 %",
+        "Weiß 2200–6500 Kelvin",
+        "Bridge für volle Funktionen"
+      ]
     },
     {
       "id": "hue-color-ambiance-gu10",
@@ -572,7 +636,16 @@
       "low365": 51.9,
       "low365Date": "2026-12-03",
       "suggestedAlarmPrice": 54.5,
-      "daysOfData": 3
+      "daysOfData": 3,
+      "ratingApprox": 4.8,
+      "reviewCountApprox": 954,
+      "features": [
+        "Hellerer Hue-Spot, 400 Lumen",
+        "Fassung GU10",
+        "Sehr tief dimmbar",
+        "Sync mit Film und Musik",
+        "Lebensdauer 25.000 Stunden"
+      ]
     },
     {
       "id": "hue-color-ambiance-mr16",
@@ -640,7 +713,16 @@
       "low365": 54.6,
       "low365Date": "2026-12-03",
       "suggestedAlarmPrice": 57.3,
-      "daysOfData": 3
+      "daysOfData": 3,
+      "ratingApprox": 4.6,
+      "reviewCountApprox": 188,
+      "features": [
+        "12-Volt-Spot, Fassung GU5.3",
+        "Passt in vorhandene Trafos",
+        "16 Millionen Farben",
+        "So hell wie 35-Watt-Halogen",
+        "Bridge für volle Funktionen"
+      ]
     }
   ],
   "moreOffers": [
@@ -651,8 +733,8 @@
       "socket": "E27",
       "kind": "color",
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/P/B0GTMTGTNN.01.LZZZZZZZ.jpg",
-      "ratingApprox": 4.5,
-      "reviewCountApprox": 50,
+      "ratingApprox": 4.2,
+      "reviewCountApprox": 97,
       "variants": [
         {
           "asin": "B0GTMTGTNN",
@@ -743,7 +825,14 @@
       "low365": 9.9,
       "low365Date": "2026-12-03",
       "suggestedAlarmPrice": 10.4,
-      "daysOfData": 3
+      "daysOfData": 3,
+      "features": [
+        "WLAN, ohne Bridge",
+        "Stromverbrauch in der App",
+        "Anwesenheitssimulation eingebaut",
+        "800 Lumen, RGBW, E27",
+        "Lokale Steuerung und Skripte"
+      ]
     },
     {
       "id": "govee-h6008-e27",
@@ -778,7 +867,16 @@
       "low365": 10.0,
       "low365Date": "2026-12-03",
       "suggestedAlarmPrice": 10.5,
-      "daysOfData": 3
+      "daysOfData": 3,
+      "ratingApprox": 4.6,
+      "reviewCountApprox": 6297,
+      "features": [
+        "Zweierpack, je 800 Lumen",
+        "Matter, ohne Bridge",
+        "54 fertige Szenen",
+        "Musik steuert die Farbe",
+        "Timer zum Aufstehen"
+      ]
     },
     {
       "id": "govee-h1401-e27",
@@ -837,7 +935,16 @@
       "low365": 29.99,
       "low365Date": "2026-12-03",
       "suggestedAlarmPrice": 31.5,
-      "daysOfData": 3
+      "daysOfData": 3,
+      "ratingApprox": 4.5,
+      "reviewCountApprox": 79,
+      "features": [
+        "Sehr hell, 1600 Lumen",
+        "CRI 90, natürliche Farben",
+        "Weiß 1000–10.000 Kelvin",
+        "Über 64 Szenen",
+        "Matter und Musiksync"
+      ]
     }
   ],
   "affiliateDisclosure": "Beim Kauf erhält der Entwickler eine Provision. Der Preis bleibt für dich gleich.",
