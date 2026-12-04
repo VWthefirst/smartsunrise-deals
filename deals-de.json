@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:10:00+01:00",
+  "updatedAt": "2026-12-04T09:15:00+01:00",
   "marketplace": "de",
   "partnerTag": "freiwerk0b-21",
   "ebayCampaignId": "5339084095",
@@ -18,7 +18,7 @@
     "en": "Compatible",
     "es": "Compatible"
   },
-  "rulesNote": "2026-12-03 refresh: Amazon same ASINs: Hue E14 B0H3Q5NHGR 53.99->54.37; Hue MR16 2er B0CDH7SLRF 83.90->83.95; eBay Hue Essential 318547321976 22.99->21.99 incl. free shipping; eBay MR16 2er 177439554353 81.90+5.99->77.02+5.99=83.01. Others re-checked unchanged (WiZ A60 9.90, GU10 15.07, A80 29.99, Essential 22.90, Premium 49.37, Hue GU10 51.90, MR16 54.60, Essential GU10 19.19, Shelly 9.90, Govee H1401 29.99, Govee H6008 19.99, eBay WiZ 4.99/4.49/4.24 +5.99, Shelly eBay 8.99+3.90 - shipping not readable today, kept). WiZ E14 B08HLP59MD showed only 'Amazon Retourenkauf' (1 left) today, price not verified, kept 2026-12-01 value. Previous: 2026-12-02 refresh: Amazon same ASINs: WiZ GU10 B0HM3GGQPF 12.83->15.07; Hue E14 B0H3Q5NHGR 54.90->53.99; eBay Hue Essential 318547321976 23.99->22.99 incl. free shipping. Others re-checked unchanged (WiZ A60 9.90, Essential 22.90, Premium 49.37, Shelly 9.90, Hue GU10 51.90, MR16 54.60/83.90, eBay WiZ 4.99/4.49/4.24 +5.99, Shelly eBay 8.99+3.90, MR16 eBay 81.90+5.99); WiZ A80/E14 and Govee pages not parseable today, kept. Previous: 2026-12-01 refresh: expanded by socket (E27, E14, GU10, GU5.3). Added socket/kind fields (app 1.8.23 already parses socket; older builds ignore unknown keys). New recommended: WiZ A80 E27 B0F8P7SHDR €29.99 (no eBay); WiZ E14 C37 B08HLP59MD €19.99 marketplace hofstein, 7 left (eBay ended/sold); WiZ GU10 B0HM3GGQPF €12.83 (eBay 377603236639 €19.90 omitted: more expensive, DE shipping unread). Hue Essential E27 Amazon €22.90 unchanged, added eBay 318547321976 MediaMarkt Jena €23.99 incl. free shipping (1× only). Hue Premium 1100 lm €49.37 unchanged; eBay 407391539764 Neuware ohne Verpackung and private 307306842275 omitted. New Hue: E14 B39 B0H3Q5NHGR €54.90 (eBay shipping unread / Differenzbesteuerung omitted); Essential GU10 B0FJ8WFRHY €19.19 (eBay 2er shipping unread omitted); GU10 400 lm B0D6NLR3H2 buy box €51.90 (marketplace G&S €49.00 skipped as not buy box; no clear eBay 1er); MR16 GU5.3 Amazon 1er B0CDHBRGP6 €54.60 and 2er B0CDH7SLRF €83.90, eBay 2er 177439554353 €81.90+€5.99=€87.89. Existing WiZ A60 Amazon B0BFJLTTL7 €9.90 same ASIN; eBay 326",
+  "rulesNote": "2026-12-04 refresh: Amazon same ASINs: WiZ GU10 B0HM3GGQPF 15.07->15.06; Hue E14 B0H3Q5NHGR 54.37->54.90. Others re-checked unchanged (WiZ A60 9.90, A80 29.99, Essential 22.90, Premium 49.37, Hue GU10 51.90, MR16 54.60/83.95, Essential GU10 19.19, Govee 19.99/29.99, eBay WiZ 4.99+5.99). Not readable today (eBay error pages / Amazon page without price), kept: WiZ E14 B08HLP59MD, Shelly Amazon B0GTMTGTNN, eBay Hue Essential 318547321976, eBay MR16 177439554353, eBay Shelly 147548141466. Previous: 2026-12-03 refresh: Amazon same ASINs: Hue E14 B0H3Q5NHGR 53.99->54.37; Hue MR16 2er B0CDH7SLRF 83.90->83.95; eBay Hue Essential 318547321976 22.99->21.99 incl. free shipping; eBay MR16 2er 177439554353 81.90+5.99->77.02+5.99=83.01. Others re-checked unchanged (WiZ A60 9.90, GU10 15.07, A80 29.99, Essential 22.90, Premium 49.37, Hue GU10 51.90, MR16 54.60, Essential GU10 19.19, Shelly 9.90, Govee H1401 29.99, Govee H6008 19.99, eBay WiZ 4.99/4.49/4.24 +5.99, Shelly eBay 8.99+3.90 - shipping not readable today, kept). WiZ E14 B08HLP59MD showed only 'Amazon Retourenkauf' (1 left) today, price not verified, kept 2026-12-01 value. Previous: 2026-12-02 refresh: Amazon same ASINs: WiZ GU10 B0HM3GGQPF 12.83->15.07; Hue E14 B0H3Q5NHGR 54.90->53.99; eBay Hue Essential 318547321976 23.99->22.99 incl. free shipping. Others re-checked unchanged (WiZ A60 9.90, Essential 22.90, Premium 49.37, Shelly 9.90, Hue GU10 51.90, MR16 54.60/83.90, eBay WiZ 4.99/4.49/4.24 +5.99, Shelly eBay 8.99+3.90, MR16 eBay 81.90+5.99); WiZ A80/E14 and Govee pages not parseable today, kept. Previous: 2026-12-01 refresh: expanded by socket (E27, E14, GU10, GU5.3). Added socket/kind fields (app 1.8.23 already parses socket; older builds ignore unknown keys). New recommended: WiZ A80 E27 B0F8P7SHDR €29.99 (no eBay); WiZ E14 C37 B08HLP59MD €19.99 marketplace hofstein, 7 left (eBay ended/sold); WiZ GU10 B0HM3GGQPF €12.83 (eBay 377603236639 €19.90 omitted: more expensive, DE shipping unread). Hue Essential E27 Amazon €22.90 unchanged, added eBay 318547321976 MediaMarkt Jena €23.99 incl. free shipping (1× only). Hue Premium 1100 lm €49.37 unchanged; eBay 407391539764 Neuware ohne Verpackung and private 307306842275 omitted. New Hue: E14 B39 B0H3Q5NHGR €54.90 (eBay shipping unread / Differenzbesteuerung omitted); Essential GU10 B0FJ8WFRHY €19.19 (eBay 2er shipping unread omitted); GU10 400 lm B0D6NLR3H2 buy box €51.90 (marketplace G&S €49.00 skipped as not buy box; no clear eBay 1er); MR16 GU5.3 Amazon 1er B0CDHBRGP6 €54.60 and 2er B0CDH7SLRF €83.90, eBay 2er 177439554353 €81.90+€5.99=€87.89. Existing WiZ A60 Amazon B0BFJLTTL7 €9.90 same ASIN; eBay 326",
   "recommended": [
     {
       "id": "wiz-colors-e27",
@@ -116,17 +116,17 @@
           3
         ]
       },
-      "low365": 9.9,
-      "low365Date": "2026-12-03",
-      "suggestedAlarmPrice": 10.4,
-      "daysOfData": 3,
       "features": [
         "WLAN, ohne Bridge",
         "16 Millionen Farben",
         "806 Lumen, Fassung E27",
         "Weiß 2000–6500 Kelvin",
         "App, Sprache und WiZmote"
-      ]
+      ],
+      "low365": 9.9,
+      "low365Date": "2026-12-04",
+      "suggestedAlarmPrice": 10.4,
+      "daysOfData": 4
     },
     {
       "id": "wiz-colors-e27-a80",
@@ -182,10 +182,6 @@
           3
         ]
       },
-      "low365": 29.99,
-      "low365Date": "2026-12-03",
-      "suggestedAlarmPrice": 31.5,
-      "daysOfData": 3,
       "ratingApprox": 3.7,
       "reviewCountApprox": 23,
       "features": [
@@ -194,7 +190,11 @@
         "Matter-fähig, ohne Bridge",
         "Große Form A80, E27",
         "SpaceSense mit zwei Lampen"
-      ]
+      ],
+      "low365": 29.99,
+      "low365Date": "2026-12-04",
+      "suggestedAlarmPrice": 31.5,
+      "daysOfData": 4
     },
     {
       "id": "wiz-colors-e14",
@@ -250,10 +250,6 @@
           3
         ]
       },
-      "low365": 19.99,
-      "low365Date": "2026-12-03",
-      "suggestedAlarmPrice": 21.0,
-      "daysOfData": 3,
       "ratingApprox": 4.5,
       "reviewCountApprox": 1162,
       "features": [
@@ -262,7 +258,11 @@
         "16 Millionen Farben",
         "Weiß 2000–6500 Kelvin",
         "SpaceSense ohne Extra-Sensor"
-      ]
+      ],
+      "low365": 19.99,
+      "low365Date": "2026-12-04",
+      "suggestedAlarmPrice": 21.0,
+      "daysOfData": 4
     },
     {
       "id": "wiz-colors-gu10",
@@ -280,8 +280,8 @@
           "url": "https://www.amazon.de/dp/B0HM3GGQPF?tag=freiwerk0b-21",
           "imageUrl": "https://m.media-amazon.com/images/I/816lz2LsO8L._AC_SL1500_.jpg",
           "sourcing": "1×1er",
-          "priceEurApprox": 15.07,
-          "unitPriceEur": 15.07
+          "priceEurApprox": 15.06,
+          "unitPriceEur": 15.06
         },
         {
           "asin": "B0HM3GGQPF",
@@ -291,8 +291,8 @@
           "url": "https://www.amazon.de/dp/B0HM3GGQPF?tag=freiwerk0b-21",
           "imageUrl": "https://m.media-amazon.com/images/I/816lz2LsO8L._AC_SL1500_.jpg",
           "sourcing": "2×1er",
-          "priceEurApprox": 30.14,
-          "unitPriceEur": 15.07
+          "priceEurApprox": 30.12,
+          "unitPriceEur": 15.06
         },
         {
           "asin": "B0HM3GGQPF",
@@ -302,8 +302,8 @@
           "url": "https://www.amazon.de/dp/B0HM3GGQPF?tag=freiwerk0b-21",
           "imageUrl": "https://m.media-amazon.com/images/I/816lz2LsO8L._AC_SL1500_.jpg",
           "sourcing": "3×1er",
-          "priceEurApprox": 45.21,
-          "unitPriceEur": 15.07
+          "priceEurApprox": 45.18,
+          "unitPriceEur": 15.06
         }
       ],
       "buttonLayout": {
@@ -318,17 +318,17 @@
           3
         ]
       },
-      "low365": 12.83,
-      "low365Date": "2026-12-01",
-      "suggestedAlarmPrice": 13.5,
-      "daysOfData": 3,
       "features": [
         "Glas-Spot, Fassung GU10",
         "345 Lumen, ohne Bridge",
         "Dimmbar bis 1 %",
         "Weiß 2200–6500 Kelvin",
         "Matter-fähig, WiZ-App"
-      ]
+      ],
+      "low365": 12.83,
+      "low365Date": "2026-12-01",
+      "suggestedAlarmPrice": 13.5,
+      "daysOfData": 4
     },
     {
       "id": "hue-essential-color-e27",
@@ -407,17 +407,17 @@
           3
         ]
       },
-      "low365": 21.99,
-      "low365Date": "2026-12-03",
-      "suggestedAlarmPrice": 23.1,
-      "daysOfData": 3,
       "features": [
         "Günstigere Hue, 806 Lumen",
         "Dimmen bis 2 %",
         "Weiß 2200–6500 Kelvin",
         "Hue-Szenen und Sprache",
         "Bridge für volle Funktionen"
-      ]
+      ],
+      "low365": 21.99,
+      "low365Date": "2026-12-04",
+      "suggestedAlarmPrice": 23.1,
+      "daysOfData": 4
     },
     {
       "id": "hue-color-ambiance-e27",
@@ -458,17 +458,17 @@
           1
         ]
       },
-      "low365": 49.37,
-      "low365Date": "2026-12-03",
-      "suggestedAlarmPrice": 51.8,
-      "daysOfData": 3,
       "features": [
         "Heller als Essential, 1100 Lumen",
         "Dimmen bis 0,2 %",
         "Tageslicht bis 17.000 Kelvin",
         "Chromasync für gleiche Farben",
         "Lebensdauer 25.000 Stunden"
-      ]
+      ],
+      "low365": 49.37,
+      "low365Date": "2026-12-04",
+      "suggestedAlarmPrice": 51.8,
+      "daysOfData": 4
     },
     {
       "id": "hue-color-ambiance-e14",
@@ -493,8 +493,8 @@
           "url": "https://www.amazon.de/dp/B0H3Q5NHGR?tag=freiwerk0b-21",
           "imageUrl": "https://m.media-amazon.com/images/I/71VbS-NkyjL._AC_SL1500_.jpg",
           "sourcing": "1×1er",
-          "priceEurApprox": 54.37,
-          "unitPriceEur": 54.37
+          "priceEurApprox": 54.9,
+          "unitPriceEur": 54.9
         }
       ],
       "buttonLayout": {
@@ -507,10 +507,6 @@
           1
         ]
       },
-      "low365": 53.99,
-      "low365Date": "2026-12-02",
-      "suggestedAlarmPrice": 56.7,
-      "daysOfData": 3,
       "ratingApprox": 4.7,
       "reviewCountApprox": 15,
       "features": [
@@ -519,7 +515,11 @@
         "Dimmen bis 0,2 %",
         "Chromasync und Kerzeneffekt",
         "Matter-fähig, Bridge nötig"
-      ]
+      ],
+      "low365": 53.99,
+      "low365Date": "2026-12-02",
+      "suggestedAlarmPrice": 56.7,
+      "daysOfData": 4
     },
     {
       "id": "hue-essential-color-gu10",
@@ -582,10 +582,6 @@
           3
         ]
       },
-      "low365": 19.19,
-      "low365Date": "2026-12-03",
-      "suggestedAlarmPrice": 20.1,
-      "daysOfData": 3,
       "ratingApprox": 4.6,
       "reviewCountApprox": 987,
       "features": [
@@ -594,7 +590,11 @@
         "Dimmen bis 2 %",
         "Weiß 2200–6500 Kelvin",
         "Bridge für volle Funktionen"
-      ]
+      ],
+      "low365": 19.19,
+      "low365Date": "2026-12-04",
+      "suggestedAlarmPrice": 20.1,
+      "daysOfData": 4
     },
     {
       "id": "hue-color-ambiance-gu10",
@@ -633,10 +633,6 @@
           1
         ]
       },
-      "low365": 51.9,
-      "low365Date": "2026-12-03",
-      "suggestedAlarmPrice": 54.5,
-      "daysOfData": 3,
       "ratingApprox": 4.8,
       "reviewCountApprox": 954,
       "features": [
@@ -645,7 +641,11 @@
         "Sehr tief dimmbar",
         "Sync mit Film und Musik",
         "Lebensdauer 25.000 Stunden"
-      ]
+      ],
+      "low365": 51.9,
+      "low365Date": "2026-12-04",
+      "suggestedAlarmPrice": 54.5,
+      "daysOfData": 4
     },
     {
       "id": "hue-color-ambiance-mr16",
@@ -710,10 +710,6 @@
           2
         ]
       },
-      "low365": 54.6,
-      "low365Date": "2026-12-03",
-      "suggestedAlarmPrice": 57.3,
-      "daysOfData": 3,
       "ratingApprox": 4.6,
       "reviewCountApprox": 188,
       "features": [
@@ -722,7 +718,11 @@
         "16 Millionen Farben",
         "So hell wie 35-Watt-Halogen",
         "Bridge für volle Funktionen"
-      ]
+      ],
+      "low365": 54.6,
+      "low365Date": "2026-12-04",
+      "suggestedAlarmPrice": 57.3,
+      "daysOfData": 4
     }
   ],
   "moreOffers": [
@@ -822,17 +822,17 @@
           3
         ]
       },
-      "low365": 9.9,
-      "low365Date": "2026-12-03",
-      "suggestedAlarmPrice": 10.4,
-      "daysOfData": 3,
       "features": [
         "WLAN, ohne Bridge",
         "Stromverbrauch in der App",
         "Anwesenheitssimulation eingebaut",
         "800 Lumen, RGBW, E27",
         "Lokale Steuerung und Skripte"
-      ]
+      ],
+      "low365": 9.9,
+      "low365Date": "2026-12-04",
+      "suggestedAlarmPrice": 10.4,
+      "daysOfData": 4
     },
     {
       "id": "govee-h6008-e27",
@@ -864,10 +864,6 @@
           2
         ]
       },
-      "low365": 10.0,
-      "low365Date": "2026-12-03",
-      "suggestedAlarmPrice": 10.5,
-      "daysOfData": 3,
       "ratingApprox": 4.6,
       "reviewCountApprox": 6297,
       "features": [
@@ -876,7 +872,11 @@
         "54 fertige Szenen",
         "Musik steuert die Farbe",
         "Timer zum Aufstehen"
-      ]
+      ],
+      "low365": 10.0,
+      "low365Date": "2026-12-04",
+      "suggestedAlarmPrice": 10.5,
+      "daysOfData": 4
     },
     {
       "id": "govee-h1401-e27",
@@ -932,10 +932,6 @@
           3
         ]
       },
-      "low365": 29.99,
-      "low365Date": "2026-12-03",
-      "suggestedAlarmPrice": 31.5,
-      "daysOfData": 3,
       "ratingApprox": 4.5,
       "reviewCountApprox": 79,
       "features": [
@@ -944,7 +940,11 @@
         "Weiß 1000–10.000 Kelvin",
         "Über 64 Szenen",
         "Matter und Musiksync"
-      ]
+      ],
+      "low365": 29.99,
+      "low365Date": "2026-12-04",
+      "suggestedAlarmPrice": 31.5,
+      "daysOfData": 4
     }
   ],
   "affiliateDisclosure": "Beim Kauf erhält der Entwickler eine Provision. Der Preis bleibt für dich gleich.",
