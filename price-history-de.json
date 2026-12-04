@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "marketplace": "de",
-  "updatedAt": "2026-12-04T13:38:38+01:00",
+  "updatedAt": "2026-12-04T13:55:41+01:00",
   "retentionDays": 365,
   "markup": 1.05,
   "rounding": "nearest_0.10_half_up",
@@ -55,7 +55,7 @@
         {
           "date": "2026-12-04",
           "source": "ebay",
-          "price": 10.98
+          "price": 9.9
         }
       ]
     },
@@ -163,7 +163,7 @@
       "brand": "Philips Hue",
       "model": "Essential White & Color Ambiance E27",
       "low365": 21.99,
-      "low365Date": "2026-12-04",
+      "low365Date": "2026-12-03",
       "low365Source": "ebay",
       "suggestedAlarmPrice": 23.1,
       "daysOfData": 4,
@@ -203,11 +203,6 @@
           "date": "2026-12-04",
           "source": "amazon",
           "price": 22.9
-        },
-        {
-          "date": "2026-12-04",
-          "source": "ebay",
-          "price": 21.99
         }
       ]
     },
