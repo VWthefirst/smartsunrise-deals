@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "marketplace": "de",
-  "updatedAt": "2026-12-07T08:59:18+01:00",
+  "updatedAt": "2026-12-08T09:17:28+01:00",
   "retentionDays": 365,
   "markup": 1.05,
   "rounding": "nearest_0.10_half_up",
@@ -11,10 +11,10 @@
       "brand": "Philips WiZ",
       "model": "Colors A60 E27",
       "low365": 9.9,
-      "low365Date": "2026-12-07",
+      "low365Date": "2026-12-08",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 10.4,
-      "daysOfData": 6,
+      "daysOfData": 7,
       "historyPartial": true,
       "entries": [
         {
@@ -74,6 +74,16 @@
         },
         {
           "date": "2026-12-07",
+          "source": "ebay",
+          "price": 9.9
+        },
+        {
+          "date": "2026-12-08",
+          "source": "amazon",
+          "price": 9.9
+        },
+        {
+          "date": "2026-12-08",
           "source": "ebay",
           "price": 9.9
         }
@@ -83,11 +93,11 @@
       "id": "wiz-colors-e27-a80",
       "brand": "Philips WiZ",
       "model": "Colors A80 E27",
-      "low365": 29.99,
-      "low365Date": "2026-12-07",
+      "low365": 25.38,
+      "low365Date": "2026-12-08",
       "low365Source": "amazon",
-      "suggestedAlarmPrice": 31.5,
-      "daysOfData": 6,
+      "suggestedAlarmPrice": 26.6,
+      "daysOfData": 7,
       "historyPartial": true,
       "entries": [
         {
@@ -119,6 +129,11 @@
           "date": "2026-12-07",
           "source": "amazon",
           "price": 29.99
+        },
+        {
+          "date": "2026-12-08",
+          "source": "amazon",
+          "price": 25.38
         }
       ]
     },
@@ -130,7 +145,7 @@
       "low365Date": "2026-12-07",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 14.2,
-      "daysOfData": 6,
+      "daysOfData": 7,
       "historyPartial": true,
       "entries": [
         {
@@ -162,6 +177,11 @@
           "date": "2026-12-07",
           "source": "amazon",
           "price": 13.5
+        },
+        {
+          "date": "2026-12-08",
+          "source": "amazon",
+          "price": 19.99
         }
       ]
     },
@@ -173,7 +193,7 @@
       "low365Date": "2026-12-01",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 13.5,
-      "daysOfData": 6,
+      "daysOfData": 7,
       "historyPartial": true,
       "entries": [
         {
@@ -205,6 +225,11 @@
           "date": "2026-12-07",
           "source": "amazon",
           "price": 15.03
+        },
+        {
+          "date": "2026-12-08",
+          "source": "amazon",
+          "price": 14.26
         }
       ]
     },
@@ -216,7 +241,7 @@
       "low365Date": "2026-12-03",
       "low365Source": "ebay",
       "suggestedAlarmPrice": 23.1,
-      "daysOfData": 6,
+      "daysOfData": 7,
       "historyPartial": true,
       "entries": [
         {
@@ -263,6 +288,11 @@
           "date": "2026-12-07",
           "source": "amazon",
           "price": 22.9
+        },
+        {
+          "date": "2026-12-08",
+          "source": "amazon",
+          "price": 24.99
         }
       ]
     },
@@ -271,10 +301,10 @@
       "brand": "Philips Hue",
       "model": "White & Color Ambiance E27",
       "low365": 49.37,
-      "low365Date": "2026-12-07",
+      "low365Date": "2026-12-08",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 51.8,
-      "daysOfData": 6,
+      "daysOfData": 7,
       "historyPartial": true,
       "entries": [
         {
@@ -306,6 +336,11 @@
           "date": "2026-12-07",
           "source": "amazon",
           "price": 49.37
+        },
+        {
+          "date": "2026-12-08",
+          "source": "amazon",
+          "price": 49.37
         }
       ]
     },
@@ -317,7 +352,7 @@
       "low365Date": "2026-12-02",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 56.7,
-      "daysOfData": 6,
+      "daysOfData": 7,
       "historyPartial": true,
       "entries": [
         {
@@ -349,6 +384,11 @@
           "date": "2026-12-07",
           "source": "amazon",
           "price": 54.9
+        },
+        {
+          "date": "2026-12-08",
+          "source": "amazon",
+          "price": 54.9
         }
       ]
     },
@@ -357,10 +397,10 @@
       "brand": "Philips Hue",
       "model": "Essential White & Color Ambiance GU10",
       "low365": 19.19,
-      "low365Date": "2026-12-05",
+      "low365Date": "2026-12-08",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 20.1,
-      "daysOfData": 6,
+      "daysOfData": 7,
       "historyPartial": true,
       "entries": [
         {
@@ -392,6 +432,11 @@
           "date": "2026-12-07",
           "source": "amazon",
           "price": 21.59
+        },
+        {
+          "date": "2026-12-08",
+          "source": "amazon",
+          "price": 19.19
         }
       ]
     },
@@ -400,10 +445,10 @@
       "brand": "Philips Hue",
       "model": "White & Color Ambiance GU10 400 lm",
       "low365": 51.9,
-      "low365Date": "2026-12-07",
+      "low365Date": "2026-12-08",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 54.5,
-      "daysOfData": 6,
+      "daysOfData": 7,
       "historyPartial": true,
       "entries": [
         {
@@ -433,6 +478,11 @@
         },
         {
           "date": "2026-12-07",
+          "source": "amazon",
+          "price": 51.9
+        },
+        {
+          "date": "2026-12-08",
           "source": "amazon",
           "price": 51.9
         }
@@ -443,10 +493,10 @@
       "brand": "Philips Hue",
       "model": "White & Color Ambiance MR16 GU5.3",
       "low365": 54.6,
-      "low365Date": "2026-12-07",
+      "low365Date": "2026-12-08",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 57.3,
-      "daysOfData": 6,
+      "daysOfData": 7,
       "historyPartial": true,
       "entries": [
         {
@@ -476,6 +526,11 @@
         },
         {
           "date": "2026-12-07",
+          "source": "amazon",
+          "price": 54.6
+        },
+        {
+          "date": "2026-12-08",
           "source": "amazon",
           "price": 54.6
         }
@@ -486,10 +541,10 @@
       "brand": "Shelly",
       "model": "Multicolor Bulb E27 Gen3",
       "low365": 9.9,
-      "low365Date": "2026-12-07",
+      "low365Date": "2026-12-08",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 10.4,
-      "daysOfData": 6,
+      "daysOfData": 7,
       "historyPartial": true,
       "entries": [
         {
@@ -549,6 +604,16 @@
         },
         {
           "date": "2026-12-07",
+          "source": "ebay",
+          "price": 12.89
+        },
+        {
+          "date": "2026-12-08",
+          "source": "amazon",
+          "price": 9.9
+        },
+        {
+          "date": "2026-12-08",
           "source": "ebay",
           "price": 12.89
         }
@@ -558,11 +623,11 @@
       "id": "govee-h6008-e27",
       "brand": "Govee",
       "model": "H6008 E27 2er",
-      "low365": 10.0,
-      "low365Date": "2026-12-07",
+      "low365": 7.0,
+      "low365Date": "2026-12-08",
       "low365Source": "amazon",
-      "suggestedAlarmPrice": 10.5,
-      "daysOfData": 6,
+      "suggestedAlarmPrice": 7.4,
+      "daysOfData": 7,
       "historyPartial": true,
       "entries": [
         {
@@ -599,6 +664,12 @@
           "date": "2026-12-07",
           "source": "amazon",
           "price": 10.0,
+          "packSize": 2
+        },
+        {
+          "date": "2026-12-08",
+          "source": "amazon",
+          "price": 7.0,
           "packSize": 2
         }
       ]
@@ -608,10 +679,10 @@
       "brand": "Govee",
       "model": "H1401 A21 E27",
       "low365": 29.99,
-      "low365Date": "2026-12-07",
+      "low365Date": "2026-12-08",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 31.5,
-      "daysOfData": 6,
+      "daysOfData": 7,
       "historyPartial": true,
       "entries": [
         {
@@ -641,6 +712,11 @@
         },
         {
           "date": "2026-12-07",
+          "source": "amazon",
+          "price": 29.99
+        },
+        {
+          "date": "2026-12-08",
           "source": "amazon",
           "price": 29.99
         }
