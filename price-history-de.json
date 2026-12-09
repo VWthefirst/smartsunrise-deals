@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "marketplace": "de",
-  "updatedAt": "2026-12-09T09:00:39+01:00",
+  "updatedAt": "2026-12-09T10:42:03+01:00",
   "retentionDays": 365,
   "markup": 1.05,
   "rounding": "nearest_0.10_half_up",
@@ -160,7 +160,7 @@
       "low365Date": "2026-12-07",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 14.2,
-      "daysOfData": 7,
+      "daysOfData": 8,
       "historyPartial": true,
       "entries": [
         {
@@ -197,6 +197,11 @@
           "date": "2026-12-08",
           "source": "amazon",
           "price": 19.99
+        },
+        {
+          "date": "2026-12-09",
+          "source": "ebay",
+          "price": 17.99
         }
       ]
     },
