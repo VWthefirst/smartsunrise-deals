@@ -16,7 +16,7 @@
         "es": "¿Te gusta SmartSunrise? Que tus amigos también despierten bien."
       },
       "intervalMinutes": 86400,
-      "firstDelayDays": 7
+      "firstDelayDays": 21
     }
   ],
   "banners": []
