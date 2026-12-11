@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:12:00+01:00",
+  "updatedAt": "2026-12-11T09:05:31+01:00",
   "marketplace": "de",
   "partnerTag": "freiwerk0b-21",
   "ebayCampaignId": "5339084095",
@@ -18,7 +18,7 @@
     "en": "Compatible",
     "es": "Compatible"
   },
-  "rulesNote": "2026-12-10 refresh: Amazon buy box: Hue MR16 1er B0CDHBRGP6 54.60->53.98; Hue GU10 B0D6NLR3H2 51.90->48.82 (buy box BuyWave GmbH, Versand Amazon, new); WiZ E14 B08HLP59MD buy box back at 13.99 (new, Light Gallery Netherlands, 8 left) -> Amazon 1x/2x/3x restored (13.99/27.98/41.97). New offers played in (standing rule 09.12.2026): Amazon Hue Essential E27 3er real 3-pack B0GPN6D8BN 45.99 (Maxideals, Versand Amazon, new) replaces 3x1er 68.70; Amazon Hue W&C E27 2er B0FJ8WXXLN 83.90 (Amazon, Auf Lager); Amazon Hue E14 3er B0H3PXCMY9 159.99 (Amazon); Amazon Hue GU10 2er B0D7QQ1WVR 78.72 (Amazon); eBay Hue Essential E27 1er 236757818565 led-centrum 24.84+7.90=32.74; eBay Hue W&C E27 1er 227180668390 mv-onlinehandel 49.00; eBay Hue E14 1er 860207061176 technikmarktplatz24 50.00; eBay Hue GU10 1er 960287755060 charlysdealmaker 37.20; eBay Hue MR16 1er 187659389735 onlineposten24 44.36; eBay Govee H6008 2er 960196978585 entdeckershop 19.95. eBay Browse API: existing eBay itemIds re-checked, prices unchanged, none ended; tier prices of WiZ 326335071808 kept. Previous: 2026-12-09 eBay Browse API refresh: existing eBay itemIds re-checked via Browse API, prices unchanged. Amazon unchanged. Previous: 2026-12-09 eBay offer added (approved by Vincent, standing rule: play in new offers without asking): WiZ E14 eBay 1er 880167859046 expert_ecommerce 17.99 incl. shipping. 2026-12-09 refresh: Amazon same ASINs: Hue Essential E27 B0FJ8YC69S 24.99->22.90 (buy box, sold by Amazon, new; multipacks N x price). WiZ E14 B08HLP59MD: Amazon shows \"Derzeit nicht verfügbar\" and the offer listing has no offers at all (hofstein 19.99 from 2026-12-08 gone) -> Amazon buttons 1x/2x/3x removed (lamp entry kept, no buttons). Others re-checked unchanged (WiZ A60 9.90, A80 25.38, GU10 14.26, Hue E27 49.37, Hue E14 54.90, Essential GU10 19.19, Hue GU10 51.90, MR16 54.60/83.95, Shelly 9.90, Govee H6008 2er 13.99, Govee H1401 29.99). eBay Browse API: existing eBay itemIds re-checked, prices unchanged, none ended; tier prices of WiZ 326335071808 kept (1-piece price unchanged). Previous: 2026-12-08 refresh: Amazon same ASINs: WiZ A80 B0F8P7SHDR 29.99->25.38; WiZ GU10 B0HM3GGQPF 15.03->14.26; Hue Essential GU10 B0FJ8WFRHY 21.59->19.19; Hue Essential E27 B0FJ8YC69S 22.90->24.99; Hue MR16 2er B0CDH7SLRF 84.90->83.95; Govee H6008 2er B0C3VLCFJR 19.99->13.99 (13.99 for the 2-pack, 7.00/bulb); WiZ E14 B08HLP59MD 13.50->19.99 (no featured buy box today, Amazon shows \"Höherer Preis als üblich\"; only new offer: hofstein 19.99 free shipping). Others unchanged. eBay Browse API: Hue Essential 4er 900112985858 99.99->64.99 (free shipping); others unchanged, tier prices of WiZ 326335071808 kept (1-piece price unchanged). Previous: 2026-12-07 eBay Browse API refresh: existing eBay itemIds re-checked via Browse API, prices unchanged. Amazon unchanged. Previous: 2026-12-07 refresh: Amazon same ASINs: WiZ GU10 B0HM3GGQPF 15.06->15.03; Hue Essential GU10 B0FJ8WFRHY 19.19->21.59; WiZ E14 B08HLP59MD 13.99->13.50. Others unchanged. Previous: 2026-12-05 refresh: Amazon same ASINs: WiZ E14 B08HLP59MD 19.99->13.99 (now sold by Light Gallery Netherlands, 16 left; multipacks N x price); Hue MR16 2er B0CDH7SLRF 83.95->84.90. Others re-checked unchanged. eBay Browse API: Shelly 3er 147548141466 25.89->30.89 (item 26.99 + 3.90); others unchanged. Previous: 2026-12-05 eBay Browse API refresh: eBay shelly-multicolor-e27-gen3 1×3er 25.89->30.89. Amazon unchanged. Previous: 2026-12-04 eBay offer update: removed ended eBay variants hue-essential-color-e27 318547321976 and hue-color-ambiance-mr16 177439554353 (Amazon kept); WiZ A60 eBay 1er 326335071808 -> fotelcom 204770160237 9.90 incl. free shipping (Technikgross 2er/3er 326335071808 kept); added Hue Essential eBay 4er topzack 900112985858 99.99 free shipping (25 €/bulb). Pack sizes are variable; max 3 Amazon and max 3 eBay buttons, best value per size, a 4er may fill a free 2er/3er slot. Amazon prices unchanged. Previous: 2026-12-04 eBay Browse API refresh: eBay shelly-multicolor-e27-gen3 1×3er 30.89->25.89; ended/not buyable (left unchanged, no replacement): 177439554353, 318547321976. Amazon unchanged. Previous: 2026-12-04 refresh: Amazon same ASINs: WiZ GU10 B0HM3GGQPF 15.07->15.06; Hue E14 B0H3Q5NHGR 54.37->54.90. Others re-checked unchanged (WiZ A60 9.90, A80 29.99, Essential 22.90, Premium 49.37, Hue GU10 51.90, MR16 54.60/83.95, Essential GU10 19.19, Govee 19.99/29.99, eBay WiZ 4.99+5.99). Not readable today (eBay error pages / Amazon page without price), kept: WiZ E14 B08HLP59MD, Shelly Amazon B0GTMTGTNN, eBay Hue Essential 318547321976, eBay MR16 177439554353, eBay Shelly 147548141466. Previous: 2026-12-03 refresh: Amazon same ASINs: Hue E14 B0H3Q5NHGR 53.99->54.37; Hue MR16 2er B0CDH7SLRF 83.90->83.95; eBay Hue Essential 318547321976 22.99->21.99 incl. free shipping; eBay MR16 2er 177439554353 81.90+5.99->77.02+5.99=83.01. Others re-checked unchanged (WiZ A60 9.90, GU10 15.07, A80 29.99, Essential 22.90, Premium 49.37, Hue GU10 51.90, MR16 54.60, Essential GU10 19.19, Shelly 9.90, Govee H1401 29.99, Govee H6008 19.99, eBay WiZ 4.99/4.49/4.24 +5.99, Shelly eBay 8.99+3.90 - shipping not readable today, kept). WiZ E14 B08HLP59MD showed only 'Amazon Retourenkauf' (1 left) today, price not verified, kept 2026-12-01 value. Previous: 2026-12-02 refresh: Amazon same ASINs: WiZ GU10 B0HM3GGQPF 12.83->15.07; Hue E14 B0H3Q5NHGR 54.90->53.99; eBay Hue Essential 318547321976 23.99->22.99 incl. free shipping. Others re-checked unchanged (WiZ A60 9.90, Essential 22.90, Premium 49.37, Shelly 9.90, Hue GU10 51.90, MR16 54.60/83.90, eBay WiZ 4.99/4.49/4.24 +5.99, Shelly eBay 8.99+3.90, MR16 eBay 81.90+5.99); WiZ A80/E14 and Govee pages not parseable today, kept. Previous: 2026-12-01 refresh: expanded by socket (E27, E14, GU10, GU5.3). Added socket/kind fields (app 1.8.23 already parses socket; older builds ignore unknown keys). New recommended: WiZ A80 E27 B0F8P7SHDR €29.99 (no eBay); WiZ E14 C37 B08HLP59MD €19.99 marketplace hofstein, 7 left (eBay ended/sold); WiZ GU10 B0HM3GGQPF €12.83 (eBay 377603236639 €19.90 omitted: more expensive, DE shipping unread). Hue Essential E27 Amazon €22.90 unchanged, added eBay 318547321976 MediaMarkt Jena €23.99 incl. free shipping (1× only). Hue Premium 1100 lm €49.37 unchanged; eBay 407391539764 Neuware ohne Verpackung and private 307306842275 omitted. New Hue: E14 B39 B0H3Q5NHGR €54.90 (eBay shipping unread / Differenzbesteuerung omitted); Essential GU10 B0FJ8WFRHY €19.19 (eBay 2er shipping unread omitted); GU10 400 lm B0D6NLR3H2 buy box €51.90 (marketplace G&S €49.00 skipped as not buy box; no clear eBay 1er); MR16 GU5.3 Amazon 1er B0CDHBRGP6 €54.60 and 2er B0CDH7SLRF €83.90, eBay 2er 177439554353 €81.90+€5.99=€87.89. Existing WiZ A60 Amazon B0BFJLTTL7 €9.90 same ASIN; eBay 326",
+  "rulesNote": "2026-12-11 refresh: Amazon buy box: Hue GU10 B0D6NLR3H2 48.82->48.00 (BuyWave GmbH); Hue E14 3er B0H3PXCMY9 159.99->154.90 (Mabuxo, new). WiZ E14 B08HLP59MD: Amazon \"Derzeit nicht verfügbar\", offer listing has no offers (also 2er B0F54NZXN8 and 4er B0C66FS5WK color variants unavailable) -> Amazon buttons 1x/2x/3x removed. eBay Browse API: WiZ E14 eBay 880167859046 ended (2026-12-10) -> replaced by 335278802806 led-centrum 15.49+7.90=23.39 (same EAN 8718699787097, new, business); Hue GU10 eBay 960287755060 not in stock -> replaced by 206755026728 nordiva-shop 45.90 (same EAN 8720169229754, new, business). Other existing eBay itemIds unchanged; tier prices of WiZ 326335071808 kept. New offers played in (standing rule 09.12.2026): Amazon Shelly 2er real 2-pack B0GWMFNBJY 16.06 (Shelly Europe, new) replaces 2x1er 19.80; Amazon Govee H6008 1er B0C2PCBRH9 9.99 and 4er B0C3VPLLMY 29.99 (Govee EU, new); eBay Hue E14 2er B39 820417433042 techworth24 81.99; eBay Hue MR16 2er 178546101569 preisalarm.shop 81.90+5.99=87.89; eBay Hue Essential GU10 1er 306900223860 nuvashopelect 31.60. Amazon ratings updated. Previous: 2026-12-10 refresh: Amazon buy box: Hue MR16 1er B0CDHBRGP6 54.60->53.98; Hue GU10 B0D6NLR3H2 51.90->48.82 (buy box BuyWave GmbH, Versand Amazon, new); WiZ E14 B08HLP59MD buy box back at 13.99 (new, Light Gallery Netherlands, 8 left) -> Amazon 1x/2x/3x restored (13.99/27.98/41.97). New offers played in (standing rule 09.12.2026): Amazon Hue Essential E27 3er real 3-pack B0GPN6D8BN 45.99 (Maxideals, Versand Amazon, new) replaces 3x1er 68.70; Amazon Hue W&C E27 2er B0FJ8WXXLN 83.90 (Amazon, Auf Lager); Amazon Hue E14 3er B0H3PXCMY9 159.99 (Amazon); Amazon Hue GU10 2er B0D7QQ1WVR 78.72 (Amazon); eBay Hue Essential E27 1er 236757818565 led-centrum 24.84+7.90=32.74; eBay Hue W&C E27 1er 227180668390 mv-onlinehandel 49.00; eBay Hue E14 1er 860207061176 technikmarktplatz24 50.00; eBay Hue GU10 1er 960287755060 charlysdealmaker 37.20; eBay Hue MR16 1er 187659389735 onlineposten24 44.36; eBay Govee H6008 2er 960196978585 entdeckershop 19.95. eBay Browse API: existing eBay itemIds re-checked, prices unchanged, none ended; tier prices of WiZ 326335071808 kept. Previous: 2026-12-09 eBay Browse API refresh: existing eBay itemIds re-checked via Browse API, prices unchanged. Amazon unchanged. Previous: 2026-12-09 eBay offer added (approved by Vincent, standing rule: play in new offers without asking): WiZ E14 eBay 1er 880167859046 expert_ecommerce 17.99 incl. shipping. 2026-12-09 refresh: Amazon same ASINs: Hue Essential E27 B0FJ8YC69S 24.99->22.90 (buy box, sold by Amazon, new; multipacks N x price). WiZ E14 B08HLP59MD: Amazon shows \"Derzeit nicht verfügbar\" and the offer listing has no offers at all (hofstein 19.99 from 2026-12-08 gone) -> Amazon buttons 1x/2x/3x removed (lamp entry kept, no buttons). Others re-checked unchanged (WiZ A60 9.90, A80 25.38, GU10 14.26, Hue E27 49.37, Hue E14 54.90, Essential GU10 19.19, Hue GU10 51.90, MR16 54.60/83.95, Shelly 9.90, Govee H6008 2er 13.99, Govee H1401 29.99). eBay Browse API: existing eBay itemIds re-checked, prices unchanged, none ended; tier prices of WiZ 326335071808 kept (1-piece price unchanged). Previous: 2026-12-08 refresh: Amazon same ASINs: WiZ A80 B0F8P7SHDR 29.99->25.38; WiZ GU10 B0HM3GGQPF 15.03->14.26; Hue Essential GU10 B0FJ8WFRHY 21.59->19.19; Hue Essential E27 B0FJ8YC69S 22.90->24.99; Hue MR16 2er B0CDH7SLRF 84.90->83.95; Govee H6008 2er B0C3VLCFJR 19.99->13.99 (13.99 for the 2-pack, 7.00/bulb); WiZ E14 B08HLP59MD 13.50->19.99 (no featured buy box today, Amazon shows \"Höherer Preis als üblich\"; only new offer: hofstein 19.99 free shipping). Others unchanged. eBay Browse API: Hue Essential 4er 900112985858 99.99->64.99 (free shipping); others unchanged, tier prices of WiZ 326335071808 kept (1-piece price unchanged). Previous: 2026-12-07 eBay Browse API refresh: existing eBay itemIds re-checked via Browse API, prices unchanged. Amazon unchanged. Previous: 2026-12-07 refresh: Amazon same ASINs: WiZ GU10 B0HM3GGQPF 15.06->15.03; Hue Essential GU10 B0FJ8WFRHY 19.19->21.59; WiZ E14 B08HLP59MD 13.99->13.50. Others unchanged. Previous: 2026-12-05 refresh: Amazon same ASINs: WiZ E14 B08HLP59MD 19.99->13.99 (now sold by Light Gallery Netherlands, 16 left; multipacks N x price); Hue MR16 2er B0CDH7SLRF 83.95->84.90. Others re-checked unchanged. eBay Browse API: Shelly 3er 147548141466 25.89->30.89 (item 26.99 + 3.90); others unchanged. Previous: 2026-12-05 eBay Browse API refresh: eBay shelly-multicolor-e27-gen3 1×3er 25.89->30.89. Amazon unchanged. Previous: 2026-12-04 eBay offer update: removed ended eBay variants hue-essential-color-e27 318547321976 and hue-color-ambiance-mr16 177439554353 (Amazon kept); WiZ A60 eBay 1er 326335071808 -> fotelcom 204770160237 9.90 incl. free shipping (Technikgross 2er/3er 326335071808 kept); added Hue Essential eBay 4er topzack 900112985858 99.99 free shipping (25 €/bulb). Pack sizes are variable; max 3 Amazon and max 3 eBay buttons, best value per size, a 4er may fill a free 2er/3er slot. Amazon prices unchanged. Previous: 2026-12-04 eBay Browse API refresh: eBay shelly-multicolor-e27-gen3 1×3er 30.89->25.89; ended/not buyable (left unchanged, no replacement): 177439554353, 318547321976. Amazon unchanged. Previous: 2026-12-04 refresh: Amazon same ASINs: WiZ GU10 B0HM3GGQPF 15.07->15.06; Hue E14 B0H3Q5NHGR 54.37->54.90. Others re-checked unchanged (WiZ A60 9.90, A80 29.99, Essential 22.90, Premium 49.37, Hue GU10 51.90, MR16 54.60/83.95, Essential GU10 19.19, Govee 19.99/29.99, eBay WiZ 4.99+5.99). Not readable today (eBay error pages / Amazon page without price), kept: WiZ E14 B08HLP59MD, Shelly Amazon B0GTMTGTNN, eBay Hue Essential 318547321976, eBay MR16 177439554353, eBay Shelly 147548141466. Previous: 2026-12-03 refresh: Amazon same ASINs: Hue E14 B0H3Q5NHGR 53.99->54.37; Hue MR16 2er B0CDH7SLRF 83.90->83.95; eBay Hue Essential 318547321976 22.99->21.99 incl. free shipping; eBay MR16 2er 177439554353 81.90+5.99->77.02+5.99=83.01. Others re-checked unchanged (WiZ A60 9.90, GU10 15.07, A80 29.99, Essential 22.90, Premium 49.37, Hue GU10 51.90, MR16 54.60, Essential GU10 19.19, Shelly 9.90, Govee H1401 29.99, Govee H6008 19.99, eBay WiZ 4.99/4.49/4.24 +5.99, Shelly eBay 8.99+3.90 - shipping not readable today, kept). WiZ E14 B08HLP59MD showed only 'Amazon Retourenkauf' (1 left) today, price not verified, kept 2026-12-01 value. Previous: 2026-12-02 refresh: Amazon same ASINs: WiZ GU10 B0HM3GGQPF 12.83->15.07; Hue E14 B0H3Q5NHGR 54.90->53.99; eBay Hue Essential 318547321976 23.99->22.99 incl. free shipping. Others re-checked unchanged (WiZ A60 9.90, Essential 22.90, Premium 49.37, Shelly 9.90, Hue GU10 51.90, MR16 54.60/83.90, eBay WiZ 4.99/4.49/4.24 +5.99, Shelly eBay 8.99+3.90, MR16 eBay 81.90+5.99); WiZ A80/E14 and Govee pages not parseable today, kept. Previous: 2026-12-01 refresh: expanded by socket (E27, E14, GU10, GU5.3). Added socket/kind fields (app 1.8.23 already parses socket; older builds ignore unknown keys). New recommended: WiZ A80 E27 B0F8P7SHDR €29.99 (no eBay); WiZ E14 C37 B08HLP59MD €19.99 marketplace hofstein, 7 left (eBay ended/sold); WiZ GU10 B0HM3GGQPF €12.83 (eBay 377603236639 €19.90 omitted: more expensive, DE shipping unread). Hue Essential E27 Amazon €22.90 unchanged, added eBay 318547321976 MediaMarkt Jena €23.99 incl. free shipping (1× only). Hue Premium 1100 lm €49.37 unchanged; eBay 407391539764 Neuware ohne Verpackung and private 307306842275 omitted. New Hue: E14 B39 B0H3Q5NHGR €54.90 (eBay shipping unread / Differenzbesteuerung omitted); Essential GU10 B0FJ8WFRHY €19.19 (eBay 2er shipping unread omitted); GU10 400 lm B0D6NLR3H2 buy box €51.90 (marketplace G&S €49.00 skipped as not buy box; no clear eBay 1er); MR16 GU5.3 Amazon 1er B0CDHBRGP6 €54.60 and 2er B0CDH7SLRF €83.90, eBay 2er 177439554353 €81.90+€5.99=€87.89. Existing WiZ A60 Amazon B0BFJLTTL7 €9.90 same ASIN; eBay 326",
   "recommended": [
     {
       "id": "wiz-colors-e27",
@@ -27,8 +27,8 @@
       "socket": "E27",
       "kind": "color",
       "imageUrl": "https://m.media-amazon.com/images/I/71QzoBdUK9L._AC_SL1500_.jpg",
-      "ratingApprox": 4.6,
-      "reviewCountApprox": 1000,
+      "ratingApprox": 4.5,
+      "reviewCountApprox": 1004,
       "variants": [
         {
           "asin": "B0BFJLTTL7",
@@ -124,9 +124,9 @@
         "App, Sprache und WiZmote"
       ],
       "low365": 9.9,
-      "low365Date": "2026-12-10",
+      "low365Date": "2026-12-11",
       "suggestedAlarmPrice": 10.4,
-      "daysOfData": 9
+      "daysOfData": 10
     },
     {
       "id": "wiz-colors-e27-a80",
@@ -182,8 +182,8 @@
           3
         ]
       },
-      "ratingApprox": 3.7,
-      "reviewCountApprox": 23,
+      "ratingApprox": 3.8,
+      "reviewCountApprox": 34,
       "features": [
         "Sehr hell, 2452 Lumen",
         "Dimmbar bis 1 %",
@@ -192,9 +192,9 @@
         "SpaceSense mit zwei Lampen"
       ],
       "low365": 25.38,
-      "low365Date": "2026-12-10",
+      "low365Date": "2026-12-11",
       "suggestedAlarmPrice": 26.6,
-      "daysOfData": 9
+      "daysOfData": 10
     },
     {
       "id": "wiz-colors-e14",
@@ -205,67 +205,31 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71Dk0Q21dIL._AC_SL1500_.jpg",
       "variants": [
         {
-          "asin": "B08HLP59MD",
-          "packSize": 1,
-          "label": "Amazon\n1×",
-          "marketplace": "amazon",
-          "url": "https://www.amazon.de/dp/B08HLP59MD?tag=freiwerk0b-21",
-          "imageUrl": "https://m.media-amazon.com/images/I/71Dk0Q21dIL._AC_SL1500_.jpg",
-          "sourcing": "1×1er",
-          "priceEurApprox": 13.99,
-          "unitPriceEur": 13.99
-        },
-        {
-          "ebayItemId": "880167859046",
+          "ebayItemId": "335278802806",
           "packSize": 1,
           "label": "eBay\n1×",
           "marketplace": "ebay",
-          "url": "https://www.ebay.de/itm/880167859046?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339084095&customid=smartsunrise&toolid=10001&mkevt=1",
+          "url": "https://www.ebay.de/itm/335278802806?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339084095&customid=smartsunrise&toolid=10001&mkevt=1",
           "imageUrl": "https://m.media-amazon.com/images/I/71Dk0Q21dIL._AC_SL1500_.jpg",
           "sourcing": "1×1er",
-          "priceEurApprox": 17.99,
-          "unitPriceEur": 17.99,
-          "shippingEur": 0,
-          "priceItemEur": 17.99
-        },
-        {
-          "asin": "B08HLP59MD",
-          "packSize": 2,
-          "label": "Amazon\n2×",
-          "marketplace": "amazon",
-          "url": "https://www.amazon.de/dp/B08HLP59MD?tag=freiwerk0b-21",
-          "imageUrl": "https://m.media-amazon.com/images/I/71Dk0Q21dIL._AC_SL1500_.jpg",
-          "sourcing": "2×1er",
-          "priceEurApprox": 27.98,
-          "unitPriceEur": 13.99
-        },
-        {
-          "asin": "B08HLP59MD",
-          "packSize": 3,
-          "label": "Amazon\n3×",
-          "marketplace": "amazon",
-          "url": "https://www.amazon.de/dp/B08HLP59MD?tag=freiwerk0b-21",
-          "imageUrl": "https://m.media-amazon.com/images/I/71Dk0Q21dIL._AC_SL1500_.jpg",
-          "sourcing": "3×1er",
-          "priceEurApprox": 41.97,
-          "unitPriceEur": 13.99
+          "priceEurApprox": 23.39,
+          "unitPriceEur": 23.39,
+          "shippingEur": 7.9,
+          "priceItemEur": 15.49
         }
       ],
       "buttonLayout": {
-        "columns": 2,
-        "rows": 3,
+        "columns": 1,
+        "rows": 1,
         "columnOrder": [
-          "amazon",
           "ebay"
         ],
         "rowPackSizes": [
-          1,
-          2,
-          3
+          1
         ]
       },
       "ratingApprox": 4.5,
-      "reviewCountApprox": 1162,
+      "reviewCountApprox": 1165,
       "features": [
         "Kerzenform E14, 470 Lumen",
         "WLAN, ohne Bridge",
@@ -276,7 +240,7 @@
       "low365": 13.5,
       "low365Date": "2026-12-07",
       "suggestedAlarmPrice": 14.2,
-      "daysOfData": 9
+      "daysOfData": 10
     },
     {
       "id": "wiz-colors-gu10",
@@ -342,7 +306,7 @@
       "low365": 12.83,
       "low365Date": "2026-12-01",
       "suggestedAlarmPrice": 13.5,
-      "daysOfData": 9
+      "daysOfData": 10
     },
     {
       "id": "hue-essential-color-e27",
@@ -352,7 +316,7 @@
       "kind": "color",
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/P/B0FJ8YC69S.01.LZZZZZZZ.jpg",
       "ratingApprox": 4.7,
-      "reviewCountApprox": 1433,
+      "reviewCountApprox": 1484,
       "bridgeRequired": true,
       "compatibilityNote": "Günstigere Hue-Variante (806 lm). Bridge nötig.",
       "warning": {
@@ -445,7 +409,7 @@
       "low365": 21.99,
       "low365Date": "2026-12-03",
       "suggestedAlarmPrice": 23.1,
-      "daysOfData": 9
+      "daysOfData": 10
     },
     {
       "id": "hue-color-ambiance-e27",
@@ -454,8 +418,8 @@
       "socket": "E27",
       "kind": "color",
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/P/B0FJ8TQFGP.01.LZZZZZZZ.jpg",
-      "ratingApprox": 4.6,
-      "reviewCountApprox": 259,
+      "ratingApprox": 4.7,
+      "reviewCountApprox": 273,
       "bridgeRequired": true,
       "compatibilityNote": "Für SmartSunrise und volle Hue-Funktionen brauchst du eine Hue Bridge (separat oder im Starter-Set).",
       "warning": {
@@ -520,9 +484,9 @@
         "Lebensdauer 25.000 Stunden"
       ],
       "low365": 49.0,
-      "low365Date": "2026-12-10",
+      "low365Date": "2026-12-11",
       "suggestedAlarmPrice": 51.5,
-      "daysOfData": 9
+      "daysOfData": 10
     },
     {
       "id": "hue-color-ambiance-e14",
@@ -564,6 +528,19 @@
           "priceItemEur": 50.0
         },
         {
+          "ebayItemId": "820417433042",
+          "packSize": 2,
+          "label": "eBay\n2×",
+          "marketplace": "ebay",
+          "url": "https://www.ebay.de/itm/820417433042?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339084095&customid=smartsunrise&toolid=10001&mkevt=1",
+          "imageUrl": "https://m.media-amazon.com/images/I/71VbS-NkyjL._AC_SL1500_.jpg",
+          "sourcing": "1×2er",
+          "priceEurApprox": 81.99,
+          "unitPriceEur": 41.0,
+          "shippingEur": 0,
+          "priceItemEur": 81.99
+        },
+        {
           "asin": "B0H3PXCMY9",
           "packSize": 3,
           "label": "Amazon\n3×",
@@ -571,24 +548,25 @@
           "url": "https://www.amazon.de/dp/B0H3PXCMY9?tag=freiwerk0b-21",
           "imageUrl": "https://m.media-amazon.com/images/I/71VbS-NkyjL._AC_SL1500_.jpg",
           "sourcing": "1×3er",
-          "priceEurApprox": 159.99,
-          "unitPriceEur": 53.33
+          "priceEurApprox": 154.9,
+          "unitPriceEur": 51.63
         }
       ],
       "buttonLayout": {
         "columns": 2,
-        "rows": 2,
+        "rows": 3,
         "columnOrder": [
           "amazon",
           "ebay"
         ],
         "rowPackSizes": [
           1,
+          2,
           3
         ]
       },
       "ratingApprox": 4.7,
-      "reviewCountApprox": 15,
+      "reviewCountApprox": 19,
       "features": [
         "Kerzenform E14, 500 Lumen",
         "Weiß 1000–20.000 Kelvin",
@@ -597,9 +575,9 @@
         "Matter-fähig, Bridge nötig"
       ],
       "low365": 50.0,
-      "low365Date": "2026-12-10",
+      "low365Date": "2026-12-11",
       "suggestedAlarmPrice": 52.5,
-      "daysOfData": 9
+      "daysOfData": 10
     },
     {
       "id": "hue-essential-color-gu10",
@@ -628,6 +606,19 @@
           "unitPriceEur": 19.19
         },
         {
+          "ebayItemId": "306900223860",
+          "packSize": 1,
+          "label": "eBay\n1×",
+          "marketplace": "ebay",
+          "url": "https://www.ebay.de/itm/306900223860?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339084095&customid=smartsunrise&toolid=10001&mkevt=1",
+          "imageUrl": "https://m.media-amazon.com/images/I/71-Mbg5sbAL._AC_SL1500_.jpg",
+          "sourcing": "1×1er",
+          "priceEurApprox": 31.6,
+          "unitPriceEur": 31.6,
+          "shippingEur": 0,
+          "priceItemEur": 31.6
+        },
+        {
           "asin": "B0FJ8WFRHY",
           "packSize": 2,
           "label": "Amazon\n2×",
@@ -651,10 +642,11 @@
         }
       ],
       "buttonLayout": {
-        "columns": 1,
+        "columns": 2,
         "rows": 3,
         "columnOrder": [
-          "amazon"
+          "amazon",
+          "ebay"
         ],
         "rowPackSizes": [
           1,
@@ -663,7 +655,7 @@
         ]
       },
       "ratingApprox": 4.6,
-      "reviewCountApprox": 987,
+      "reviewCountApprox": 1020,
       "features": [
         "Günstiger Hue-Spot, 345 Lumen",
         "Fassung GU10",
@@ -672,9 +664,9 @@
         "Bridge für volle Funktionen"
       ],
       "low365": 19.19,
-      "low365Date": "2026-12-10",
+      "low365Date": "2026-12-11",
       "suggestedAlarmPrice": 20.1,
-      "daysOfData": 9
+      "daysOfData": 10
     },
     {
       "id": "hue-color-ambiance-gu10",
@@ -699,21 +691,21 @@
           "url": "https://www.amazon.de/dp/B0D6NLR3H2?tag=freiwerk0b-21",
           "imageUrl": "https://m.media-amazon.com/images/I/61jpyY1bG6L._AC_SL1500_.jpg",
           "sourcing": "1×1er",
-          "priceEurApprox": 48.82,
-          "unitPriceEur": 48.82
+          "priceEurApprox": 48.0,
+          "unitPriceEur": 48.0
         },
         {
-          "ebayItemId": "960287755060",
+          "ebayItemId": "206755026728",
           "packSize": 1,
           "label": "eBay\n1×",
           "marketplace": "ebay",
-          "url": "https://www.ebay.de/itm/960287755060?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339084095&customid=smartsunrise&toolid=10001&mkevt=1",
+          "url": "https://www.ebay.de/itm/206755026728?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339084095&customid=smartsunrise&toolid=10001&mkevt=1",
           "imageUrl": "https://m.media-amazon.com/images/I/61jpyY1bG6L._AC_SL1500_.jpg",
           "sourcing": "1×1er",
-          "priceEurApprox": 37.2,
-          "unitPriceEur": 37.2,
+          "priceEurApprox": 45.9,
+          "unitPriceEur": 45.9,
           "shippingEur": 0,
-          "priceItemEur": 37.2
+          "priceItemEur": 45.9
         },
         {
           "asin": "B0D7QQ1WVR",
@@ -739,8 +731,8 @@
           2
         ]
       },
-      "ratingApprox": 4.8,
-      "reviewCountApprox": 954,
+      "ratingApprox": 4.6,
+      "reviewCountApprox": 455,
       "features": [
         "Hellerer Hue-Spot, 400 Lumen",
         "Fassung GU10",
@@ -751,7 +743,7 @@
       "low365": 37.2,
       "low365Date": "2026-12-10",
       "suggestedAlarmPrice": 39.1,
-      "daysOfData": 9
+      "daysOfData": 10
     },
     {
       "id": "hue-color-ambiance-mr16",
@@ -802,6 +794,19 @@
           "sourcing": "1×2er",
           "priceEurApprox": 83.95,
           "unitPriceEur": 41.98
+        },
+        {
+          "ebayItemId": "178546101569",
+          "packSize": 2,
+          "label": "eBay\n2×",
+          "marketplace": "ebay",
+          "url": "https://www.ebay.de/itm/178546101569?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339084095&customid=smartsunrise&toolid=10001&mkevt=1",
+          "imageUrl": "https://m.media-amazon.com/images/I/612+6P2+nhL._AC_SL1500_.jpg",
+          "sourcing": "1×2er",
+          "priceEurApprox": 87.89,
+          "unitPriceEur": 43.95,
+          "shippingEur": 5.99,
+          "priceItemEur": 81.9
         }
       ],
       "buttonLayout": {
@@ -817,7 +822,7 @@
         ]
       },
       "ratingApprox": 4.6,
-      "reviewCountApprox": 188,
+      "reviewCountApprox": 191,
       "features": [
         "12-Volt-Spot, Fassung GU5.3",
         "Passt in vorhandene Trafos",
@@ -826,9 +831,9 @@
         "Bridge für volle Funktionen"
       ],
       "low365": 44.36,
-      "low365Date": "2026-12-10",
+      "low365Date": "2026-12-11",
       "suggestedAlarmPrice": 46.6,
-      "daysOfData": 9
+      "daysOfData": 10
     }
   ],
   "moreOffers": [
@@ -839,8 +844,8 @@
       "socket": "E27",
       "kind": "color",
       "imageUrl": "https://images-eu.ssl-images-amazon.com/images/P/B0GTMTGTNN.01.LZZZZZZZ.jpg",
-      "ratingApprox": 4.2,
-      "reviewCountApprox": 97,
+      "ratingApprox": 4.3,
+      "reviewCountApprox": 106,
       "variants": [
         {
           "asin": "B0GTMTGTNN",
@@ -867,15 +872,15 @@
           "priceItemEur": 8.99
         },
         {
-          "asin": "B0GTMTGTNN",
+          "asin": "B0GWMFNBJY",
           "packSize": 2,
           "label": "Amazon\n2×",
           "marketplace": "amazon",
-          "url": "https://www.amazon.de/dp/B0GTMTGTNN?tag=freiwerk0b-21",
+          "url": "https://www.amazon.de/dp/B0GWMFNBJY?tag=freiwerk0b-21",
           "imageUrl": "https://images-eu.ssl-images-amazon.com/images/P/B0GTMTGTNN.01.LZZZZZZZ.jpg",
-          "sourcing": "2×1er",
-          "priceEurApprox": 19.8,
-          "unitPriceEur": 9.9
+          "sourcing": "1×2er",
+          "priceEurApprox": 16.06,
+          "unitPriceEur": 8.03
         },
         {
           "ebayItemId": "147548141466",
@@ -936,9 +941,9 @@
         "Lokale Steuerung und Skripte"
       ],
       "low365": 9.9,
-      "low365Date": "2026-12-10",
+      "low365Date": "2026-12-11",
       "suggestedAlarmPrice": 10.4,
-      "daysOfData": 9
+      "daysOfData": 10
     },
     {
       "id": "govee-h6008-e27",
@@ -948,6 +953,17 @@
       "kind": "color",
       "imageUrl": "https://m.media-amazon.com/images/I/61WKX3mvrKL._AC_SL1500_.jpg",
       "variants": [
+        {
+          "asin": "B0C2PCBRH9",
+          "packSize": 1,
+          "label": "Amazon\n1×",
+          "marketplace": "amazon",
+          "url": "https://www.amazon.de/dp/B0C2PCBRH9?tag=freiwerk0b-21",
+          "imageUrl": "https://m.media-amazon.com/images/I/61WKX3mvrKL._AC_SL1500_.jpg",
+          "sourcing": "1×1er",
+          "priceEurApprox": 9.99,
+          "unitPriceEur": 9.99
+        },
         {
           "asin": "B0C3VLCFJR",
           "packSize": 2,
@@ -971,21 +987,34 @@
           "unitPriceEur": 9.98,
           "shippingEur": 0,
           "priceItemEur": 19.95
+        },
+        {
+          "asin": "B0C3VPLLMY",
+          "packSize": 4,
+          "label": "Amazon\n4×",
+          "marketplace": "amazon",
+          "url": "https://www.amazon.de/dp/B0C3VPLLMY?tag=freiwerk0b-21",
+          "imageUrl": "https://m.media-amazon.com/images/I/61WKX3mvrKL._AC_SL1500_.jpg",
+          "sourcing": "1×4er",
+          "priceEurApprox": 29.99,
+          "unitPriceEur": 7.5
         }
       ],
       "buttonLayout": {
         "columns": 2,
-        "rows": 1,
+        "rows": 3,
         "columnOrder": [
           "amazon",
           "ebay"
         ],
         "rowPackSizes": [
-          2
+          1,
+          2,
+          4
         ]
       },
       "ratingApprox": 4.6,
-      "reviewCountApprox": 6297,
+      "reviewCountApprox": 6400,
       "features": [
         "Zweierpack, je 800 Lumen",
         "Matter, ohne Bridge",
@@ -996,7 +1025,7 @@
       "low365": 7.0,
       "low365Date": "2026-12-10",
       "suggestedAlarmPrice": 7.4,
-      "daysOfData": 9
+      "daysOfData": 10
     },
     {
       "id": "govee-h1401-e27",
@@ -1053,7 +1082,7 @@
         ]
       },
       "ratingApprox": 4.5,
-      "reviewCountApprox": 79,
+      "reviewCountApprox": 85,
       "features": [
         "Sehr hell, 1600 Lumen",
         "CRI 90, natürliche Farben",
@@ -1062,9 +1091,9 @@
         "Matter und Musiksync"
       ],
       "low365": 29.99,
-      "low365Date": "2026-12-10",
+      "low365Date": "2026-12-11",
       "suggestedAlarmPrice": 31.5,
-      "daysOfData": 9
+      "daysOfData": 10
     }
   ],
   "affiliateDisclosure": "Beim Kauf erhält der Entwickler eine Provision. Der Preis bleibt für dich gleich.",
