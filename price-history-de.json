@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "marketplace": "de",
-  "updatedAt": "2026-12-16T09:07:43+01:00",
+  "updatedAt": "2026-12-16T09:22:17+01:00",
   "retentionDays": 365,
   "markup": 1.05,
   "rounding": "nearest_0.10_half_up",
@@ -545,10 +545,10 @@
       "id": "hue-color-ambiance-e27",
       "brand": "Philips Hue",
       "model": "White & Color Ambiance E27",
-      "low365": 49.0,
+      "low365": 48.0,
       "low365Date": "2026-12-16",
       "low365Source": "ebay",
-      "suggestedAlarmPrice": 51.5,
+      "suggestedAlarmPrice": 50.4,
       "daysOfData": 14,
       "historyPartial": true,
       "entries": [
@@ -650,7 +650,7 @@
         {
           "date": "2026-12-16",
           "source": "ebay",
-          "price": 49.0
+          "price": 48.0
         }
       ]
     },
@@ -979,7 +979,7 @@
         {
           "date": "2026-12-16",
           "source": "amazon",
-          "price": 45.49
+          "price": 49.26
         },
         {
           "date": "2026-12-16",
