@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "marketplace": "de",
-  "updatedAt": "2026-12-19T08:53:27+01:00",
+  "updatedAt": "2026-12-21T08:59:45+01:00",
   "retentionDays": 365,
   "markup": 1.05,
   "rounding": "nearest_0.10_half_up",
@@ -10,11 +10,11 @@
       "id": "wiz-colors-e27",
       "brand": "Philips WiZ",
       "model": "Colors A60 E27",
-      "low365": 8.02,
-      "low365Date": "2026-12-17",
+      "low365": 6.0,
+      "low365Date": "2026-12-21",
       "low365Source": "amazon",
-      "suggestedAlarmPrice": 8.4,
-      "daysOfData": 16,
+      "suggestedAlarmPrice": 6.3,
+      "daysOfData": 17,
       "historyPartial": true,
       "entries": [
         {
@@ -174,6 +174,16 @@
         },
         {
           "date": "2026-12-19",
+          "source": "ebay",
+          "price": 9.9
+        },
+        {
+          "date": "2026-12-21",
+          "source": "amazon",
+          "price": 6.0
+        },
+        {
+          "date": "2026-12-21",
           "source": "ebay",
           "price": 9.9
         }
@@ -187,7 +197,7 @@
       "low365Date": "2026-12-19",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 26.6,
-      "daysOfData": 16,
+      "daysOfData": 17,
       "historyPartial": true,
       "entries": [
         {
@@ -269,6 +279,11 @@
           "date": "2026-12-19",
           "source": "amazon",
           "price": 25.38
+        },
+        {
+          "date": "2026-12-21",
+          "source": "amazon",
+          "price": 29.99
         }
       ]
     },
@@ -280,7 +295,7 @@
       "low365Date": "2026-12-07",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 14.2,
-      "daysOfData": 16,
+      "daysOfData": 17,
       "historyPartial": true,
       "entries": [
         {
@@ -367,6 +382,11 @@
           "date": "2026-12-19",
           "source": "ebay",
           "price": 23.39
+        },
+        {
+          "date": "2026-12-21",
+          "source": "ebay",
+          "price": 23.39
         }
       ]
     },
@@ -378,7 +398,7 @@
       "low365Date": "2026-12-01",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 13.5,
-      "daysOfData": 16,
+      "daysOfData": 17,
       "historyPartial": true,
       "entries": [
         {
@@ -460,6 +480,11 @@
           "date": "2026-12-19",
           "source": "amazon",
           "price": 14.26
+        },
+        {
+          "date": "2026-12-21",
+          "source": "amazon",
+          "price": 13.99
         }
       ]
     },
@@ -468,10 +493,10 @@
       "brand": "Philips Hue",
       "model": "Essential White & Color Ambiance E27",
       "low365": 19.99,
-      "low365Date": "2026-12-19",
+      "low365Date": "2026-12-21",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 21.0,
-      "daysOfData": 16,
+      "daysOfData": 17,
       "historyPartial": true,
       "entries": [
         {
@@ -608,6 +633,16 @@
           "date": "2026-12-19",
           "source": "ebay",
           "price": 22.99
+        },
+        {
+          "date": "2026-12-21",
+          "source": "amazon",
+          "price": 19.99
+        },
+        {
+          "date": "2026-12-21",
+          "source": "ebay",
+          "price": 22.99
         }
       ]
     },
@@ -619,7 +654,7 @@
       "low365Date": "2026-12-19",
       "low365Source": "ebay",
       "suggestedAlarmPrice": 48.9,
-      "daysOfData": 16,
+      "daysOfData": 17,
       "historyPartial": true,
       "entries": [
         {
@@ -741,6 +776,16 @@
           "date": "2026-12-19",
           "source": "ebay",
           "price": 46.55
+        },
+        {
+          "date": "2026-12-21",
+          "source": "amazon",
+          "price": 49.37
+        },
+        {
+          "date": "2026-12-21",
+          "source": "ebay",
+          "price": 49.0
         }
       ]
     },
@@ -749,10 +794,10 @@
       "brand": "Philips Hue",
       "model": "White & Color Ambiance B39 E14",
       "low365": 48.0,
-      "low365Date": "2026-12-19",
+      "low365Date": "2026-12-21",
       "low365Source": "ebay",
       "suggestedAlarmPrice": 50.4,
-      "daysOfData": 16,
+      "daysOfData": 17,
       "historyPartial": true,
       "entries": [
         {
@@ -874,6 +919,16 @@
           "date": "2026-12-19",
           "source": "ebay",
           "price": 48.0
+        },
+        {
+          "date": "2026-12-21",
+          "source": "amazon",
+          "price": 54.9
+        },
+        {
+          "date": "2026-12-21",
+          "source": "ebay",
+          "price": 48.0
         }
       ]
     },
@@ -885,7 +940,7 @@
       "low365Date": "2026-12-19",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 19.5,
-      "daysOfData": 16,
+      "daysOfData": 17,
       "historyPartial": true,
       "entries": [
         {
@@ -1002,6 +1057,16 @@
           "date": "2026-12-19",
           "source": "ebay",
           "price": 30.86
+        },
+        {
+          "date": "2026-12-21",
+          "source": "amazon",
+          "price": 19.19
+        },
+        {
+          "date": "2026-12-21",
+          "source": "ebay",
+          "price": 31.92
         }
       ]
     },
@@ -1013,7 +1078,7 @@
       "low365Date": "2026-12-10",
       "low365Source": "ebay",
       "suggestedAlarmPrice": 39.1,
-      "daysOfData": 16,
+      "daysOfData": 17,
       "historyPartial": true,
       "entries": [
         {
@@ -1135,6 +1200,16 @@
           "date": "2026-12-19",
           "source": "ebay",
           "price": 39.2
+        },
+        {
+          "date": "2026-12-21",
+          "source": "amazon",
+          "price": 51.9
+        },
+        {
+          "date": "2026-12-21",
+          "source": "ebay",
+          "price": 38.45
         }
       ]
     },
@@ -1146,7 +1221,7 @@
       "low365Date": "2026-12-15",
       "low365Source": "ebay",
       "suggestedAlarmPrice": 46.6,
-      "daysOfData": 16,
+      "daysOfData": 17,
       "historyPartial": true,
       "entries": [
         {
@@ -1266,6 +1341,16 @@
         },
         {
           "date": "2026-12-19",
+          "source": "ebay",
+          "price": 46.9
+        },
+        {
+          "date": "2026-12-21",
+          "source": "amazon",
+          "price": 53.98
+        },
+        {
+          "date": "2026-12-21",
           "source": "ebay",
           "price": 46.9
         }
@@ -1276,10 +1361,10 @@
       "brand": "Shelly",
       "model": "Multicolor Bulb E27 Gen3",
       "low365": 9.9,
-      "low365Date": "2026-12-19",
+      "low365Date": "2026-12-21",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 10.4,
-      "daysOfData": 16,
+      "daysOfData": 17,
       "historyPartial": true,
       "entries": [
         {
@@ -1439,6 +1524,16 @@
         },
         {
           "date": "2026-12-19",
+          "source": "ebay",
+          "price": 12.89
+        },
+        {
+          "date": "2026-12-21",
+          "source": "amazon",
+          "price": 9.9
+        },
+        {
+          "date": "2026-12-21",
           "source": "ebay",
           "price": 12.89
         }
@@ -1452,7 +1547,7 @@
       "low365Date": "2026-12-10",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 7.4,
-      "daysOfData": 16,
+      "daysOfData": 17,
       "historyPartial": true,
       "entries": [
         {
@@ -1549,6 +1644,11 @@
           "date": "2026-12-19",
           "source": "amazon",
           "price": 9.99
+        },
+        {
+          "date": "2026-12-21",
+          "source": "amazon",
+          "price": 9.99
         }
       ]
     },
@@ -1557,10 +1657,10 @@
       "brand": "Govee",
       "model": "H1401 A21 E27",
       "low365": 29.99,
-      "low365Date": "2026-12-19",
+      "low365Date": "2026-12-21",
       "low365Source": "amazon",
       "suggestedAlarmPrice": 31.5,
-      "daysOfData": 16,
+      "daysOfData": 17,
       "historyPartial": true,
       "entries": [
         {
@@ -1640,6 +1740,11 @@
         },
         {
           "date": "2026-12-19",
+          "source": "amazon",
+          "price": 29.99
+        },
+        {
+          "date": "2026-12-21",
           "source": "amazon",
           "price": 29.99
         }
