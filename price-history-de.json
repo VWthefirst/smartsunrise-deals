@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "marketplace": "de",
-  "updatedAt": "2026-12-21T08:59:45+01:00",
+  "updatedAt": "2026-12-21T08:59:53+01:00",
   "retentionDays": 365,
   "markup": 1.05,
   "rounding": "nearest_0.10_half_up",

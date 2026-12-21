@@ -462,19 +462,6 @@
           "sourcing": "1×2er",
           "priceEurApprox": 87.9,
           "unitPriceEur": 43.95
-        },
-        {
-          "ebayItemId": "227317856750",
-          "packSize": 2,
-          "label": "eBay\n2×",
-          "marketplace": "ebay",
-          "url": "https://www.ebay.de/itm/227317856750?mkcid=1&mkrid=707-53477-19255-0&siteid=77&campid=5339084095&customid=smartsunrise&toolid=10001&mkevt=1",
-          "imageUrl": "https://images-eu.ssl-images-amazon.com/images/P/B0FJ8TQFGP.01.LZZZZZZZ.jpg",
-          "sourcing": "1×2er",
-          "priceEurApprox": 76.0,
-          "unitPriceEur": 38.0,
-          "shippingEur": 0,
-          "priceItemEur": 76.0
         }
       ],
       "buttonLayout": {
